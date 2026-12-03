@@ -1,0 +1,2771 @@
+{
+  "mode": "recorded",
+  "original_head": "9c39ae230056ebed66d9c63cf7dea40f26082728f9caa21d7d55ea535a0b44ed",
+  "error": null,
+  "absolute_tolerance": 1e-09,
+  "context_changes": [],
+  "context": {
+    "original": {
+      "env_snapshot": {
+        "cpu_count": 32,
+        "machine": "AMD64",
+        "os": "Windows-10-10.0.26300-SP0",
+        "pip_freeze": [
+          "annotated-types==0.8.0",
+          "cloudpickle==3.1.3",
+          "colorama==0.4.6",
+          "iniconfig==2.3.1",
+          "joblib==1.6.0",
+          "numpy==2.2.6",
+          "packaging==26.4",
+          "pandas==2.2.3",
+          "pip==26.3",
+          "pluggy==1.7.0",
+          "pydantic==2.14.4",
+          "pydantic_core==2.50.5",
+          "Pygments==2.21.0",
+          "pytest==8.4.2",
+          "python-dateutil==4.0.0",
+          "pytz==2026.6",
+          "scikit-learn==1.6.1",
+          "scipy==1.17.1",
+          "setuptools==84.2.1",
+          "threadpoolctl==3.8.0",
+          "typing-inspection==0.4.5",
+          "typing_extensions==4.16.0",
+          "tzdata==2026.6",
+          "wheel==0.48.0"
+        ],
+        "pip_freeze_sha256": "fdab2f3aab157a93c41115fc980c5355de1c86ebc066c5e4b5b53fe39d0e0aee",
+        "python": "3.11.15",
+        "threadpools": [
+          {
+            "architecture": "SkylakeX",
+            "internal_api": "openblas",
+            "num_threads": 1,
+            "version": "0.3.29"
+          },
+          {
+            "architecture": null,
+            "internal_api": "openmp",
+            "num_threads": 1,
+            "version": null
+          },
+          {
+            "architecture": "SkylakeX",
+            "internal_api": "openblas",
+            "num_threads": 1,
+            "version": "0.3.30"
+          }
+        ]
+      },
+      "seed_set": {
+        "note_rng": null,
+        "numpy": 44,
+        "python": 44,
+        "sklearn_random_state": 44
+      },
+      "data_hash": {
+        "sha256": "ff5fc1f247213db5fd49539610bcd5a98033bbd0307524fde3127251752aa073",
+        "step": "load_data"
+      }
+    },
+    "replayed": {
+      "env_snapshot": {
+        "cpu_count": 32,
+        "machine": "AMD64",
+        "os": "Windows-10-10.0.26300-SP0",
+        "pip_freeze": [
+          "annotated-types==0.8.0",
+          "cloudpickle==3.1.3",
+          "colorama==0.4.6",
+          "iniconfig==2.3.1",
+          "joblib==1.6.0",
+          "numpy==2.2.6",
+          "packaging==26.4",
+          "pandas==2.2.3",
+          "pip==26.3",
+          "pluggy==1.7.0",
+          "pydantic==2.14.4",
+          "pydantic_core==2.50.5",
+          "Pygments==2.21.0",
+          "pytest==8.4.2",
+          "python-dateutil==4.0.0",
+          "pytz==2026.6",
+          "scikit-learn==1.6.1",
+          "scipy==1.17.1",
+          "setuptools==84.2.1",
+          "threadpoolctl==3.8.0",
+          "typing-inspection==0.4.5",
+          "typing_extensions==4.16.0",
+          "tzdata==2026.6",
+          "wheel==0.48.0"
+        ],
+        "pip_freeze_sha256": "fdab2f3aab157a93c41115fc980c5355de1c86ebc066c5e4b5b53fe39d0e0aee",
+        "python": "3.11.15",
+        "threadpools": [
+          {
+            "architecture": "SkylakeX",
+            "internal_api": "openblas",
+            "num_threads": 1,
+            "version": "0.3.29"
+          },
+          {
+            "architecture": null,
+            "internal_api": "openmp",
+            "num_threads": 1,
+            "version": null
+          },
+          {
+            "architecture": "SkylakeX",
+            "internal_api": "openblas",
+            "num_threads": 1,
+            "version": "0.3.30"
+          }
+        ]
+      },
+      "seed_set": {
+        "note_rng": null,
+        "numpy": 44,
+        "python": 44,
+        "sklearn_random_state": 44
+      },
+      "data_hash": {
+        "sha256": "ff5fc1f247213db5fd49539610bcd5a98033bbd0307524fde3127251752aa073",
+        "step": "load_data"
+      }
+    }
+  },
+  "steps": [
+    {
+      "step": "load_data",
+      "status": "identical",
+      "cause": "",
+      "original": {
+        "tool": "load_data",
+        "arguments": {},
+        "unseeded": false,
+        "result": {
+          "features": 30,
+          "rows": 569,
+          "sha256": "ff5fc1f247213db5fd49539610bcd5a98033bbd0307524fde3127251752aa073",
+          "validation_rows": 143
+        }
+      },
+      "replayed": {
+        "tool": "load_data",
+        "arguments": {},
+        "unseeded": false,
+        "result": {
+          "features": 30,
+          "rows": 569,
+          "sha256": "ff5fc1f247213db5fd49539610bcd5a98033bbd0307524fde3127251752aa073",
+          "validation_rows": 143
+        }
+      }
+    },
+    {
+      "step": "trial/1/propose",
+      "status": "identical",
+      "cause": "",
+      "original": {
+        "request": {
+          "format": {
+            "additionalProperties": false,
+            "properties": {
+              "max_depth": {
+                "enum": [
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12
+                ],
+                "maximum": 12,
+                "minimum": 2,
+                "title": "Max Depth",
+                "type": "integer"
+              },
+              "n_estimators": {
+                "maximum": 64,
+                "minimum": 8,
+                "title": "N Estimators",
+                "type": "integer"
+              }
+            },
+            "required": [
+              "n_estimators",
+              "max_depth"
+            ],
+            "title": "Variant",
+            "type": "object"
+          },
+          "messages": [
+            {
+              "content": "Propose one random forest variant. Return only a JSON object with integer keys n_estimators (8 to 64) and max_depth (2 to 12). Pick a pair absent from the trial history. Vary depth and number of trees to explore validation accuracy.",
+              "role": "system"
+            },
+            {
+              "content": "{\"dataset\":\"Wisconsin diagnostic breast cancer\",\"history\":[],\"of\":5,\"trial\":1}",
+              "role": "user"
+            }
+          ],
+          "model": "qwen2.5:1.5b-instruct-q4_K_M",
+          "options": {
+            "num_ctx": 1024,
+            "num_gpu": 0,
+            "num_predict": 80,
+            "num_thread": 4,
+            "temperature": 0.7
+          },
+          "provider": "ollama",
+          "stream": false
+        },
+        "message": {
+          "content": "{\n  \"n_estimators\": 50,\n  \"max_depth\": 4\n}",
+          "role": "assistant"
+        },
+        "model": "qwen2.5:1.5b-instruct-q4_K_M"
+      },
+      "replayed": {
+        "request": {
+          "format": {
+            "additionalProperties": false,
+            "properties": {
+              "max_depth": {
+                "enum": [
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12
+                ],
+                "maximum": 12,
+                "minimum": 2,
+                "title": "Max Depth",
+                "type": "integer"
+              },
+              "n_estimators": {
+                "maximum": 64,
+                "minimum": 8,
+                "title": "N Estimators",
+                "type": "integer"
+              }
+            },
+            "required": [
+              "n_estimators",
+              "max_depth"
+            ],
+            "title": "Variant",
+            "type": "object"
+          },
+          "messages": [
+            {
+              "content": "Propose one random forest variant. Return only a JSON object with integer keys n_estimators (8 to 64) and max_depth (2 to 12). Pick a pair absent from the trial history. Vary depth and number of trees to explore validation accuracy.",
+              "role": "system"
+            },
+            {
+              "content": "{\"dataset\":\"Wisconsin diagnostic breast cancer\",\"history\":[],\"of\":5,\"trial\":1}",
+              "role": "user"
+            }
+          ],
+          "model": "qwen2.5:1.5b-instruct-q4_K_M",
+          "options": {
+            "num_ctx": 1024,
+            "num_gpu": 0,
+            "num_predict": 80,
+            "num_thread": 4,
+            "temperature": 0.7
+          },
+          "provider": "ollama",
+          "stream": false
+        },
+        "message": {
+          "content": "{\n  \"n_estimators\": 50,\n  \"max_depth\": 4\n}",
+          "role": "assistant"
+        },
+        "model": "qwen2.5:1.5b-instruct-q4_K_M"
+      }
+    },
+    {
+      "step": "trial/1/train_model",
+      "status": "identical",
+      "cause": "",
+      "original": {
+        "tool": "train_model",
+        "arguments": {
+          "params": {
+            "max_depth": 4,
+            "n_estimators": 50
+          }
+        },
+        "unseeded": false,
+        "result": {
+          "params": {
+            "max_depth": 4,
+            "n_estimators": 50
+          },
+          "trees_sha256": "7872d0b4e050342423300c511c4e809717d46fa96801287b2a38d940a7d418df"
+        }
+      },
+      "replayed": {
+        "tool": "train_model",
+        "arguments": {
+          "params": {
+            "max_depth": 4,
+            "n_estimators": 50
+          }
+        },
+        "unseeded": false,
+        "result": {
+          "params": {
+            "max_depth": 4,
+            "n_estimators": 50
+          },
+          "trees_sha256": "7872d0b4e050342423300c511c4e809717d46fa96801287b2a38d940a7d418df"
+        }
+      }
+    },
+    {
+      "step": "trial/1/evaluate",
+      "status": "identical",
+      "cause": "",
+      "original": {
+        "tool": "evaluate",
+        "arguments": {
+          "model_sha256": "7872d0b4e050342423300c511c4e809717d46fa96801287b2a38d940a7d418df"
+        },
+        "unseeded": false,
+        "result": {
+          "accuracy": 0.972027972027972,
+          "predictions": [
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1
+          ]
+        }
+      },
+      "replayed": {
+        "tool": "evaluate",
+        "arguments": {
+          "model_sha256": "7872d0b4e050342423300c511c4e809717d46fa96801287b2a38d940a7d418df"
+        },
+        "unseeded": false,
+        "result": {
+          "accuracy": 0.972027972027972,
+          "predictions": [
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "step": "trial/2/propose",
+      "status": "identical",
+      "cause": "",
+      "original": {
+        "request": {
+          "format": {
+            "additionalProperties": false,
+            "properties": {
+              "max_depth": {
+                "enum": [
+                  2,
+                  3,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12
+                ],
+                "maximum": 12,
+                "minimum": 2,
+                "title": "Max Depth",
+                "type": "integer"
+              },
+              "n_estimators": {
+                "maximum": 64,
+                "minimum": 8,
+                "title": "N Estimators",
+                "type": "integer"
+              }
+            },
+            "required": [
+              "n_estimators",
+              "max_depth"
+            ],
+            "title": "Variant",
+            "type": "object"
+          },
+          "messages": [
+            {
+              "content": "Propose one random forest variant. Return only a JSON object with integer keys n_estimators (8 to 64) and max_depth (2 to 12). Pick a pair absent from the trial history. Vary depth and number of trees to explore validation accuracy.",
+              "role": "system"
+            },
+            {
+              "content": "{\"dataset\":\"Wisconsin diagnostic breast cancer\",\"history\":[{\"accuracy\":0.972027972027972,\"params\":{\"max_depth\":4,\"n_estimators\":50},\"trial\":1}],\"of\":5,\"trial\":2}",
+              "role": "user"
+            }
+          ],
+          "model": "qwen2.5:1.5b-instruct-q4_K_M",
+          "options": {
+            "num_ctx": 1024,
+            "num_gpu": 0,
+            "num_predict": 80,
+            "num_thread": 4,
+            "temperature": 0.7
+          },
+          "provider": "ollama",
+          "stream": false
+        },
+        "message": {
+          "content": "{\n  \"n_estimators\": 8,\n  \"max_depth\": 3\n}",
+          "role": "assistant"
+        },
+        "model": "qwen2.5:1.5b-instruct-q4_K_M"
+      },
+      "replayed": {
+        "request": {
+          "format": {
+            "additionalProperties": false,
+            "properties": {
+              "max_depth": {
+                "enum": [
+                  2,
+                  3,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12
+                ],
+                "maximum": 12,
+                "minimum": 2,
+                "title": "Max Depth",
+                "type": "integer"
+              },
+              "n_estimators": {
+                "maximum": 64,
+                "minimum": 8,
+                "title": "N Estimators",
+                "type": "integer"
+              }
+            },
+            "required": [
+              "n_estimators",
+              "max_depth"
+            ],
+            "title": "Variant",
+            "type": "object"
+          },
+          "messages": [
+            {
+              "content": "Propose one random forest variant. Return only a JSON object with integer keys n_estimators (8 to 64) and max_depth (2 to 12). Pick a pair absent from the trial history. Vary depth and number of trees to explore validation accuracy.",
+              "role": "system"
+            },
+            {
+              "content": "{\"dataset\":\"Wisconsin diagnostic breast cancer\",\"history\":[{\"accuracy\":0.972027972027972,\"params\":{\"max_depth\":4,\"n_estimators\":50},\"trial\":1}],\"of\":5,\"trial\":2}",
+              "role": "user"
+            }
+          ],
+          "model": "qwen2.5:1.5b-instruct-q4_K_M",
+          "options": {
+            "num_ctx": 1024,
+            "num_gpu": 0,
+            "num_predict": 80,
+            "num_thread": 4,
+            "temperature": 0.7
+          },
+          "provider": "ollama",
+          "stream": false
+        },
+        "message": {
+          "content": "{\n  \"n_estimators\": 8,\n  \"max_depth\": 3\n}",
+          "role": "assistant"
+        },
+        "model": "qwen2.5:1.5b-instruct-q4_K_M"
+      }
+    },
+    {
+      "step": "trial/2/train_model",
+      "status": "identical",
+      "cause": "",
+      "original": {
+        "tool": "train_model",
+        "arguments": {
+          "params": {
+            "max_depth": 3,
+            "n_estimators": 8
+          }
+        },
+        "unseeded": false,
+        "result": {
+          "params": {
+            "max_depth": 3,
+            "n_estimators": 8
+          },
+          "trees_sha256": "a746ee95cfb06be5bcf68923c836fdc9a6ca306000adfc3405de8243bce6c468"
+        }
+      },
+      "replayed": {
+        "tool": "train_model",
+        "arguments": {
+          "params": {
+            "max_depth": 3,
+            "n_estimators": 8
+          }
+        },
+        "unseeded": false,
+        "result": {
+          "params": {
+            "max_depth": 3,
+            "n_estimators": 8
+          },
+          "trees_sha256": "a746ee95cfb06be5bcf68923c836fdc9a6ca306000adfc3405de8243bce6c468"
+        }
+      }
+    },
+    {
+      "step": "trial/2/evaluate",
+      "status": "identical",
+      "cause": "",
+      "original": {
+        "tool": "evaluate",
+        "arguments": {
+          "model_sha256": "a746ee95cfb06be5bcf68923c836fdc9a6ca306000adfc3405de8243bce6c468"
+        },
+        "unseeded": false,
+        "result": {
+          "accuracy": 0.958041958041958,
+          "predictions": [
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1
+          ]
+        }
+      },
+      "replayed": {
+        "tool": "evaluate",
+        "arguments": {
+          "model_sha256": "a746ee95cfb06be5bcf68923c836fdc9a6ca306000adfc3405de8243bce6c468"
+        },
+        "unseeded": false,
+        "result": {
+          "accuracy": 0.958041958041958,
+          "predictions": [
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "step": "trial/3/propose",
+      "status": "identical",
+      "cause": "",
+      "original": {
+        "request": {
+          "format": {
+            "additionalProperties": false,
+            "properties": {
+              "max_depth": {
+                "enum": [
+                  2,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12
+                ],
+                "maximum": 12,
+                "minimum": 2,
+                "title": "Max Depth",
+                "type": "integer"
+              },
+              "n_estimators": {
+                "maximum": 64,
+                "minimum": 8,
+                "title": "N Estimators",
+                "type": "integer"
+              }
+            },
+            "required": [
+              "n_estimators",
+              "max_depth"
+            ],
+            "title": "Variant",
+            "type": "object"
+          },
+          "messages": [
+            {
+              "content": "Propose one random forest variant. Return only a JSON object with integer keys n_estimators (8 to 64) and max_depth (2 to 12). Pick a pair absent from the trial history. Vary depth and number of trees to explore validation accuracy.",
+              "role": "system"
+            },
+            {
+              "content": "{\"dataset\":\"Wisconsin diagnostic breast cancer\",\"history\":[{\"accuracy\":0.972027972027972,\"params\":{\"max_depth\":4,\"n_estimators\":50},\"trial\":1},{\"accuracy\":0.958041958041958,\"params\":{\"max_depth\":3,\"n_estimators\":8},\"trial\":2}],\"of\":5,\"trial\":3}",
+              "role": "user"
+            }
+          ],
+          "model": "qwen2.5:1.5b-instruct-q4_K_M",
+          "options": {
+            "num_ctx": 1024,
+            "num_gpu": 0,
+            "num_predict": 80,
+            "num_thread": 4,
+            "temperature": 0.7
+          },
+          "provider": "ollama",
+          "stream": false
+        },
+        "message": {
+          "content": "{\n  \"n_estimators\": 8,\n  \"max_depth\": 2\n}",
+          "role": "assistant"
+        },
+        "model": "qwen2.5:1.5b-instruct-q4_K_M"
+      },
+      "replayed": {
+        "request": {
+          "format": {
+            "additionalProperties": false,
+            "properties": {
+              "max_depth": {
+                "enum": [
+                  2,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12
+                ],
+                "maximum": 12,
+                "minimum": 2,
+                "title": "Max Depth",
+                "type": "integer"
+              },
+              "n_estimators": {
+                "maximum": 64,
+                "minimum": 8,
+                "title": "N Estimators",
+                "type": "integer"
+              }
+            },
+            "required": [
+              "n_estimators",
+              "max_depth"
+            ],
+            "title": "Variant",
+            "type": "object"
+          },
+          "messages": [
+            {
+              "content": "Propose one random forest variant. Return only a JSON object with integer keys n_estimators (8 to 64) and max_depth (2 to 12). Pick a pair absent from the trial history. Vary depth and number of trees to explore validation accuracy.",
+              "role": "system"
+            },
+            {
+              "content": "{\"dataset\":\"Wisconsin diagnostic breast cancer\",\"history\":[{\"accuracy\":0.972027972027972,\"params\":{\"max_depth\":4,\"n_estimators\":50},\"trial\":1},{\"accuracy\":0.958041958041958,\"params\":{\"max_depth\":3,\"n_estimators\":8},\"trial\":2}],\"of\":5,\"trial\":3}",
+              "role": "user"
+            }
+          ],
+          "model": "qwen2.5:1.5b-instruct-q4_K_M",
+          "options": {
+            "num_ctx": 1024,
+            "num_gpu": 0,
+            "num_predict": 80,
+            "num_thread": 4,
+            "temperature": 0.7
+          },
+          "provider": "ollama",
+          "stream": false
+        },
+        "message": {
+          "content": "{\n  \"n_estimators\": 8,\n  \"max_depth\": 2\n}",
+          "role": "assistant"
+        },
+        "model": "qwen2.5:1.5b-instruct-q4_K_M"
+      }
+    },
+    {
+      "step": "trial/3/train_model",
+      "status": "identical",
+      "cause": "",
+      "original": {
+        "tool": "train_model",
+        "arguments": {
+          "params": {
+            "max_depth": 2,
+            "n_estimators": 8
+          }
+        },
+        "unseeded": false,
+        "result": {
+          "params": {
+            "max_depth": 2,
+            "n_estimators": 8
+          },
+          "trees_sha256": "fdbab965631983961d0639efcc0c7a6f88d547f0263b8f8ca32704b7e9cf4480"
+        }
+      },
+      "replayed": {
+        "tool": "train_model",
+        "arguments": {
+          "params": {
+            "max_depth": 2,
+            "n_estimators": 8
+          }
+        },
+        "unseeded": false,
+        "result": {
+          "params": {
+            "max_depth": 2,
+            "n_estimators": 8
+          },
+          "trees_sha256": "fdbab965631983961d0639efcc0c7a6f88d547f0263b8f8ca32704b7e9cf4480"
+        }
+      }
+    },
+    {
+      "step": "trial/3/evaluate",
+      "status": "identical",
+      "cause": "",
+      "original": {
+        "tool": "evaluate",
+        "arguments": {
+          "model_sha256": "fdbab965631983961d0639efcc0c7a6f88d547f0263b8f8ca32704b7e9cf4480"
+        },
+        "unseeded": false,
+        "result": {
+          "accuracy": 0.965034965034965,
+          "predictions": [
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1
+          ]
+        }
+      },
+      "replayed": {
+        "tool": "evaluate",
+        "arguments": {
+          "model_sha256": "fdbab965631983961d0639efcc0c7a6f88d547f0263b8f8ca32704b7e9cf4480"
+        },
+        "unseeded": false,
+        "result": {
+          "accuracy": 0.965034965034965,
+          "predictions": [
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "step": "trial/4/propose",
+      "status": "identical",
+      "cause": "",
+      "original": {
+        "request": {
+          "format": {
+            "additionalProperties": false,
+            "properties": {
+              "max_depth": {
+                "enum": [
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12
+                ],
+                "maximum": 12,
+                "minimum": 2,
+                "title": "Max Depth",
+                "type": "integer"
+              },
+              "n_estimators": {
+                "maximum": 64,
+                "minimum": 8,
+                "title": "N Estimators",
+                "type": "integer"
+              }
+            },
+            "required": [
+              "n_estimators",
+              "max_depth"
+            ],
+            "title": "Variant",
+            "type": "object"
+          },
+          "messages": [
+            {
+              "content": "Propose one random forest variant. Return only a JSON object with integer keys n_estimators (8 to 64) and max_depth (2 to 12). Pick a pair absent from the trial history. Vary depth and number of trees to explore validation accuracy.",
+              "role": "system"
+            },
+            {
+              "content": "{\"dataset\":\"Wisconsin diagnostic breast cancer\",\"history\":[{\"accuracy\":0.972027972027972,\"params\":{\"max_depth\":4,\"n_estimators\":50},\"trial\":1},{\"accuracy\":0.958041958041958,\"params\":{\"max_depth\":3,\"n_estimators\":8},\"trial\":2},{\"accuracy\":0.965034965034965,\"params\":{\"max_depth\":2,\"n_estimators\":8},\"trial\":3}],\"of\":5,\"trial\":4}",
+              "role": "user"
+            }
+          ],
+          "model": "qwen2.5:1.5b-instruct-q4_K_M",
+          "options": {
+            "num_ctx": 1024,
+            "num_gpu": 0,
+            "num_predict": 80,
+            "num_thread": 4,
+            "temperature": 0.7
+          },
+          "provider": "ollama",
+          "stream": false
+        },
+        "message": {
+          "content": "{\n  \"n_estimators\": 8,\n  \"max_depth\": 12\n}",
+          "role": "assistant"
+        },
+        "model": "qwen2.5:1.5b-instruct-q4_K_M"
+      },
+      "replayed": {
+        "request": {
+          "format": {
+            "additionalProperties": false,
+            "properties": {
+              "max_depth": {
+                "enum": [
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12
+                ],
+                "maximum": 12,
+                "minimum": 2,
+                "title": "Max Depth",
+                "type": "integer"
+              },
+              "n_estimators": {
+                "maximum": 64,
+                "minimum": 8,
+                "title": "N Estimators",
+                "type": "integer"
+              }
+            },
+            "required": [
+              "n_estimators",
+              "max_depth"
+            ],
+            "title": "Variant",
+            "type": "object"
+          },
+          "messages": [
+            {
+              "content": "Propose one random forest variant. Return only a JSON object with integer keys n_estimators (8 to 64) and max_depth (2 to 12). Pick a pair absent from the trial history. Vary depth and number of trees to explore validation accuracy.",
+              "role": "system"
+            },
+            {
+              "content": "{\"dataset\":\"Wisconsin diagnostic breast cancer\",\"history\":[{\"accuracy\":0.972027972027972,\"params\":{\"max_depth\":4,\"n_estimators\":50},\"trial\":1},{\"accuracy\":0.958041958041958,\"params\":{\"max_depth\":3,\"n_estimators\":8},\"trial\":2},{\"accuracy\":0.965034965034965,\"params\":{\"max_depth\":2,\"n_estimators\":8},\"trial\":3}],\"of\":5,\"trial\":4}",
+              "role": "user"
+            }
+          ],
+          "model": "qwen2.5:1.5b-instruct-q4_K_M",
+          "options": {
+            "num_ctx": 1024,
+            "num_gpu": 0,
+            "num_predict": 80,
+            "num_thread": 4,
+            "temperature": 0.7
+          },
+          "provider": "ollama",
+          "stream": false
+        },
+        "message": {
+          "content": "{\n  \"n_estimators\": 8,\n  \"max_depth\": 12\n}",
+          "role": "assistant"
+        },
+        "model": "qwen2.5:1.5b-instruct-q4_K_M"
+      }
+    },
+    {
+      "step": "trial/4/train_model",
+      "status": "identical",
+      "cause": "",
+      "original": {
+        "tool": "train_model",
+        "arguments": {
+          "params": {
+            "max_depth": 12,
+            "n_estimators": 8
+          }
+        },
+        "unseeded": false,
+        "result": {
+          "params": {
+            "max_depth": 12,
+            "n_estimators": 8
+          },
+          "trees_sha256": "aa24b9f09e370275a31cfa3227723b03a591e392bc7e39e830726ec36a3e720f"
+        }
+      },
+      "replayed": {
+        "tool": "train_model",
+        "arguments": {
+          "params": {
+            "max_depth": 12,
+            "n_estimators": 8
+          }
+        },
+        "unseeded": false,
+        "result": {
+          "params": {
+            "max_depth": 12,
+            "n_estimators": 8
+          },
+          "trees_sha256": "aa24b9f09e370275a31cfa3227723b03a591e392bc7e39e830726ec36a3e720f"
+        }
+      }
+    },
+    {
+      "step": "trial/4/evaluate",
+      "status": "identical",
+      "cause": "",
+      "original": {
+        "tool": "evaluate",
+        "arguments": {
+          "model_sha256": "aa24b9f09e370275a31cfa3227723b03a591e392bc7e39e830726ec36a3e720f"
+        },
+        "unseeded": false,
+        "result": {
+          "accuracy": 0.965034965034965,
+          "predictions": [
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1
+          ]
+        }
+      },
+      "replayed": {
+        "tool": "evaluate",
+        "arguments": {
+          "model_sha256": "aa24b9f09e370275a31cfa3227723b03a591e392bc7e39e830726ec36a3e720f"
+        },
+        "unseeded": false,
+        "result": {
+          "accuracy": 0.965034965034965,
+          "predictions": [
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "step": "trial/5/propose",
+      "status": "identical",
+      "cause": "",
+      "original": {
+        "request": {
+          "format": {
+            "additionalProperties": false,
+            "properties": {
+              "max_depth": {
+                "enum": [
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10,
+                  11
+                ],
+                "maximum": 12,
+                "minimum": 2,
+                "title": "Max Depth",
+                "type": "integer"
+              },
+              "n_estimators": {
+                "maximum": 64,
+                "minimum": 8,
+                "title": "N Estimators",
+                "type": "integer"
+              }
+            },
+            "required": [
+              "n_estimators",
+              "max_depth"
+            ],
+            "title": "Variant",
+            "type": "object"
+          },
+          "messages": [
+            {
+              "content": "Propose one random forest variant. Return only a JSON object with integer keys n_estimators (8 to 64) and max_depth (2 to 12). Pick a pair absent from the trial history. Vary depth and number of trees to explore validation accuracy.",
+              "role": "system"
+            },
+            {
+              "content": "{\"dataset\":\"Wisconsin diagnostic breast cancer\",\"history\":[{\"accuracy\":0.972027972027972,\"params\":{\"max_depth\":4,\"n_estimators\":50},\"trial\":1},{\"accuracy\":0.958041958041958,\"params\":{\"max_depth\":3,\"n_estimators\":8},\"trial\":2},{\"accuracy\":0.965034965034965,\"params\":{\"max_depth\":2,\"n_estimators\":8},\"trial\":3},{\"accuracy\":0.965034965034965,\"params\":{\"max_depth\":12,\"n_estimators\":8},\"trial\":4}],\"of\":5,\"trial\":5}",
+              "role": "user"
+            }
+          ],
+          "model": "qwen2.5:1.5b-instruct-q4_K_M",
+          "options": {
+            "num_ctx": 1024,
+            "num_gpu": 0,
+            "num_predict": 80,
+            "num_thread": 4,
+            "temperature": 0.7
+          },
+          "provider": "ollama",
+          "stream": false
+        },
+        "message": {
+          "content": "{\"n_estimators\": 8, \"max_depth\": 10}",
+          "role": "assistant"
+        },
+        "model": "qwen2.5:1.5b-instruct-q4_K_M"
+      },
+      "replayed": {
+        "request": {
+          "format": {
+            "additionalProperties": false,
+            "properties": {
+              "max_depth": {
+                "enum": [
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10,
+                  11
+                ],
+                "maximum": 12,
+                "minimum": 2,
+                "title": "Max Depth",
+                "type": "integer"
+              },
+              "n_estimators": {
+                "maximum": 64,
+                "minimum": 8,
+                "title": "N Estimators",
+                "type": "integer"
+              }
+            },
+            "required": [
+              "n_estimators",
+              "max_depth"
+            ],
+            "title": "Variant",
+            "type": "object"
+          },
+          "messages": [
+            {
+              "content": "Propose one random forest variant. Return only a JSON object with integer keys n_estimators (8 to 64) and max_depth (2 to 12). Pick a pair absent from the trial history. Vary depth and number of trees to explore validation accuracy.",
+              "role": "system"
+            },
+            {
+              "content": "{\"dataset\":\"Wisconsin diagnostic breast cancer\",\"history\":[{\"accuracy\":0.972027972027972,\"params\":{\"max_depth\":4,\"n_estimators\":50},\"trial\":1},{\"accuracy\":0.958041958041958,\"params\":{\"max_depth\":3,\"n_estimators\":8},\"trial\":2},{\"accuracy\":0.965034965034965,\"params\":{\"max_depth\":2,\"n_estimators\":8},\"trial\":3},{\"accuracy\":0.965034965034965,\"params\":{\"max_depth\":12,\"n_estimators\":8},\"trial\":4}],\"of\":5,\"trial\":5}",
+              "role": "user"
+            }
+          ],
+          "model": "qwen2.5:1.5b-instruct-q4_K_M",
+          "options": {
+            "num_ctx": 1024,
+            "num_gpu": 0,
+            "num_predict": 80,
+            "num_thread": 4,
+            "temperature": 0.7
+          },
+          "provider": "ollama",
+          "stream": false
+        },
+        "message": {
+          "content": "{\"n_estimators\": 8, \"max_depth\": 10}",
+          "role": "assistant"
+        },
+        "model": "qwen2.5:1.5b-instruct-q4_K_M"
+      }
+    },
+    {
+      "step": "trial/5/train_model",
+      "status": "identical",
+      "cause": "",
+      "original": {
+        "tool": "train_model",
+        "arguments": {
+          "params": {
+            "max_depth": 10,
+            "n_estimators": 8
+          }
+        },
+        "unseeded": false,
+        "result": {
+          "params": {
+            "max_depth": 10,
+            "n_estimators": 8
+          },
+          "trees_sha256": "aa24b9f09e370275a31cfa3227723b03a591e392bc7e39e830726ec36a3e720f"
+        }
+      },
+      "replayed": {
+        "tool": "train_model",
+        "arguments": {
+          "params": {
+            "max_depth": 10,
+            "n_estimators": 8
+          }
+        },
+        "unseeded": false,
+        "result": {
+          "params": {
+            "max_depth": 10,
+            "n_estimators": 8
+          },
+          "trees_sha256": "aa24b9f09e370275a31cfa3227723b03a591e392bc7e39e830726ec36a3e720f"
+        }
+      }
+    },
+    {
+      "step": "trial/5/evaluate",
+      "status": "identical",
+      "cause": "",
+      "original": {
+        "tool": "evaluate",
+        "arguments": {
+          "model_sha256": "aa24b9f09e370275a31cfa3227723b03a591e392bc7e39e830726ec36a3e720f"
+        },
+        "unseeded": false,
+        "result": {
+          "accuracy": 0.965034965034965,
+          "predictions": [
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1
+          ]
+        }
+      },
+      "replayed": {
+        "tool": "evaluate",
+        "arguments": {
+          "model_sha256": "aa24b9f09e370275a31cfa3227723b03a591e392bc7e39e830726ec36a3e720f"
+        },
+        "unseeded": false,
+        "result": {
+          "accuracy": 0.965034965034965,
+          "predictions": [
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "step": "select_best",
+      "status": "identical",
+      "cause": "",
+      "original": {
+        "tool": "select_best",
+        "arguments": {
+          "trials": [
+            {
+              "accuracy": 0.972027972027972,
+              "params": {
+                "max_depth": 4,
+                "n_estimators": 50
+              },
+              "trial": 1
+            },
+            {
+              "accuracy": 0.958041958041958,
+              "params": {
+                "max_depth": 3,
+                "n_estimators": 8
+              },
+              "trial": 2
+            },
+            {
+              "accuracy": 0.965034965034965,
+              "params": {
+                "max_depth": 2,
+                "n_estimators": 8
+              },
+              "trial": 3
+            },
+            {
+              "accuracy": 0.965034965034965,
+              "params": {
+                "max_depth": 12,
+                "n_estimators": 8
+              },
+              "trial": 4
+            },
+            {
+              "accuracy": 0.965034965034965,
+              "params": {
+                "max_depth": 10,
+                "n_estimators": 8
+              },
+              "trial": 5
+            }
+          ]
+        },
+        "unseeded": false,
+        "result": {
+          "accuracy": 0.972027972027972,
+          "params": {
+            "max_depth": 4,
+            "n_estimators": 50
+          },
+          "trial": 1
+        }
+      },
+      "replayed": {
+        "tool": "select_best",
+        "arguments": {
+          "trials": [
+            {
+              "accuracy": 0.972027972027972,
+              "params": {
+                "max_depth": 4,
+                "n_estimators": 50
+              },
+              "trial": 1
+            },
+            {
+              "accuracy": 0.958041958041958,
+              "params": {
+                "max_depth": 3,
+                "n_estimators": 8
+              },
+              "trial": 2
+            },
+            {
+              "accuracy": 0.965034965034965,
+              "params": {
+                "max_depth": 2,
+                "n_estimators": 8
+              },
+              "trial": 3
+            },
+            {
+              "accuracy": 0.965034965034965,
+              "params": {
+                "max_depth": 12,
+                "n_estimators": 8
+              },
+              "trial": 4
+            },
+            {
+              "accuracy": 0.965034965034965,
+              "params": {
+                "max_depth": 10,
+                "n_estimators": 8
+              },
+              "trial": 5
+            }
+          ]
+        },
+        "unseeded": false,
+        "result": {
+          "accuracy": 0.972027972027972,
+          "params": {
+            "max_depth": 4,
+            "n_estimators": 50
+          },
+          "trial": 1
+        }
+      }
+    },
+    {
+      "step": "write_note",
+      "status": "different",
+      "cause": "Note ID draws from OS entropy with no seed",
+      "original": {
+        "tool": "write_note",
+        "arguments": {
+          "best": {
+            "accuracy": 0.972027972027972,
+            "params": {
+              "max_depth": 4,
+              "n_estimators": 50
+            },
+            "trial": 1
+          }
+        },
+        "unseeded": true,
+        "result": {
+          "best": {
+            "accuracy": 0.972027972027972,
+            "params": {
+              "max_depth": 4,
+              "n_estimators": 50
+            },
+            "trial": 1
+          },
+          "note_id": "0f841386c4a09de2b4572f00c89d7ddf"
+        }
+      },
+      "replayed": {
+        "tool": "write_note",
+        "arguments": {
+          "best": {
+            "accuracy": 0.972027972027972,
+            "params": {
+              "max_depth": 4,
+              "n_estimators": 50
+            },
+            "trial": 1
+          }
+        },
+        "unseeded": true,
+        "result": {
+          "best": {
+            "accuracy": 0.972027972027972,
+            "params": {
+              "max_depth": 4,
+              "n_estimators": 50
+            },
+            "trial": 1
+          },
+          "note_id": "fc9cd0ccb15333e792b45478dea22f27"
+        }
+      }
+    }
+  ],
+  "counts": {
+    "identical": 17,
+    "numerically-close": 0,
+    "different": 1,
+    "missing": 0
+  }
+}

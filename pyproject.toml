@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "run-ledger"
+version = "0.1.0"
+description = "Record and replay a small agent-driven experiment"
+requires-python = ">=3.11,<3.12"
+dependencies = ["numpy==2.2.6", "scikit-learn==1.6.1", "pandas==2.2.3", "pydantic>=2.10,<3", "threadpoolctl>=3.1,<4"]
+
+[project.optional-dependencies]
+test = ["pytest>=8,<9"]
+
+[project.scripts]
+runledger = "runledger.cli:main"
+
+[tool.setuptools]
+packages = ["runledger", "runledger_demo"]
+package-dir = {runledger = "src/runledger", runledger_demo = "examples/breast_cancer_agent"}
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
